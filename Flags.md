@@ -2,11 +2,11 @@
 Description of the flags and examples of usage.
 
 ## --ns flag
-Next to this flag, you need to provide the ID of a *screen* session in which Minecraft server is running.
+Next to this flag, you need to provide the ID of a *screen* session in which the Minecraft server is running.
 
 For example, --ns 1337
 
-This flag is needed to generate *stoper* and *starter* scripts, so use it every time when screen session ID was changed.
+This flag is needed to generate *stopper* and *starter* scripts, so use it whenever the screen session ID was changed.
 
 ## --d flag
 Next to this flag, you need to provide a number - how much time the Chest needs to wait before it stops the server. The default value of this flag is 30 seconds.
@@ -25,10 +25,10 @@ Next to this flag, you need to provide a path to the folder with the files that 
 
 For example, --f ~/minecraft/server
 
-This flag is needed to generate *packer* script, so use it every time when the path to your server's files was changed.
+This flag is needed to generate *packer* script, so use it whenever the path to your server's files was changed.
 
 ## --bf flag
-Next to this flag, you need to provide an ID of the folder in Google Drive where you want program to upload backup archives.
+Next to this flag, you need to provide an ID of the folder in Google Drive where you want the program to upload backup archives.
 
 For example, --bf 1CK_qrcch93HXvbG1NMfTExtZ9GhaJYm
 
