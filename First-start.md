@@ -1,6 +1,6 @@
 # First start
 
-If you want to **build** Chest tool on your own - please, [check this instruction](https://github.com/ArtemkaKun/Chest/wiki/How-to-build)
+If you want to **build** Chest tool on your own - please, [check this instruction](https://github.com/ArtemkaKun/Chest/wiki/How-to-build).
 
 For start using Chest tool, follow the steps below:
 1. Download the latest stable executable file (chest_v0.0.1, for example) from [Releases](https://github.com/ArtemkaKun/Chest/releases) page.
