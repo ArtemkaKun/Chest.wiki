@@ -1,4 +1,4 @@
-Welcome to the Chest wiki!
+# Welcome to the Chest wiki!
 
 [First start](https://github.com/ArtemkaKun/Chest/wiki/First-start)
 
