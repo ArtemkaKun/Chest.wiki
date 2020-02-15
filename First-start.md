@@ -9,8 +9,8 @@ For start using Chest tool, follow the steps below:
 4. Place this file in the same directory with Chest executable file (from step 1) file.
 5. Go to your Google Drive, create a folder where you want the program to upload the backups (make a copy of the folder ID - you can find it in your browser address bar).
 6. Now run the Chest file with parameters --ns id_of_your_screen_session --f path_to_the_folder_of_the_server --bf id_of_the_folder_where_program_will_be_upload_backups --test true. More about flags you can find [here](https://github.com/ArtemkaKun/Chest/wiki/Flags).
-7. For the first time, next to the folder will be created Bash files packer, starter, stoper. Also, the program will ask you to check the link and provide the code - this is because Chest is not verified by Google and you need to allow access to your Google Drive. Just check the link and provide a code.
+7. For the first time, next to the folder will be created Bash files packer, starter, stopper. Also, the program will ask you to check the link and provide the code - this is because Chest is not verified by Google and you need to allow access to your Google Drive. Just check the link and provide a code.
 
-After these steps, the program will run in test mode and back up your files (need to wait a few minutes while the program uploads the archive to Google Drive). If all steps of backup process will be completed with no error and archive will appear in your Google Drive storage - **good job!**
+After these steps, the program will run in test mode and back up your files (need to wait a few minutes while the program uploads the archive to Google Drive). If all steps of the backup process will be completed with no error and archive will appear in your Google Drive storage - **good job!**
  
 Now you can check [Flags](https://github.com/ArtemkaKun/Chest/wiki/Flags) page and run Chest in normal mode
